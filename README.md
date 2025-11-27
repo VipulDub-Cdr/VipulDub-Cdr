@@ -1,6 +1,6 @@
-<div align="center">
+<!-- <div align="center">
    <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
-</div>
+</div> -->
 
 
 <h1><b>Hi , I'm Vipul Dubey </b>
@@ -79,7 +79,8 @@ Gmail: vipuldubey041@gmai.com
 
 ## Profile Statistics
 
- <div align=center>
+
+ <div>
 
 ![VipulDub-Cdr's Stats](https://github-readme-stats.vercel.app/api?username=VipulDub-Cdr&theme=dark&show_icons=true&hide_border=true&count_private=false)
 
@@ -89,7 +90,7 @@ Gmail: vipuldubey041@gmai.com
 <hr>
 <br>
 
- <div align=center>
+ <div>
   
 ![VipulDub-Cdr's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VipulDub-Cdr&theme=dark&show_icons=true&hide_border=true&layout=compact)
   
