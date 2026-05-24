@@ -17,7 +17,7 @@
 <a href="https://www.linkedin.com/in/vipul-dubey-541629256/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <br>
 
-Gmail: vipuldubey041@gmai.com 
+Gmail: vipuldubey041@gmail.com 
 <br/>
 
 <!-- <div style="  display: flex;
