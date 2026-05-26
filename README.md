@@ -30,7 +30,6 @@ Gmail: vipuldubey041@gmail.com
 - Hi, I’m Vipul Dubey, a CSE student passionate about building efficient, scalable, and intelligent systems.
 - I am skilled in React, Node.js, and PostgreSQL for creating impactful web applications.
 - I am focused on leveraging emerging technologies to design practical solutions.
-- Feel free to explore my portfolio [link](https://vipuldubey.vercel.app)
 
 <!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br> -->
 
